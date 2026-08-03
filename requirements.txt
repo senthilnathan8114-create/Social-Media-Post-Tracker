@@ -1,0 +1,16 @@
+numpy
+pandas
+nltk
+scikit-learn
+matplotlib
+seaborn
+tqdm
+fpdf
+tensorflow
+easyocr
+Pillow
+pyautogui
+mss
+opencv-python
+Flask
+requests
